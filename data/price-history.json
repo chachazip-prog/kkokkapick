@@ -1,16 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T22:13:32.373Z",
+  "updatedAt": "2026-12-17T03:07:48.534Z",
   "retention": "bounded_demo_events",
   "events": [
-    {
-      "productId": "adpickbiz_56b7f79c",
-      "observedAt": "2026-11-27T23:13:38.188Z",
-      "previousPrice": 56015,
-      "price": 53214,
-      "direction": "down",
-      "changeAmount": -2801
-    },
     {
       "productId": "adpickbiz_95c0a0b3",
       "observedAt": "2026-11-27T23:13:38.188Z",
@@ -8002,6 +7994,14 @@
       "price": 32869,
       "direction": "up",
       "changeAmount": 351
+    },
+    {
+      "productId": "adpickbiz_29638130",
+      "observedAt": "2026-12-17T03:07:48.534Z",
+      "previousPrice": 102730,
+      "price": 89150,
+      "direction": "down",
+      "changeAmount": -13580
     }
   ]
 }
