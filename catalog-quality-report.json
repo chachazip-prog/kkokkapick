@@ -1,173 +1,172 @@
 {
-  "syncedAt": "2026-12-19T02:56:12.780Z",
-  "sourceProducts": 694,
-  "canonicalProducts": 654,
+  "syncedAt": "2026-12-19T08:51:55.115Z",
+  "sourceProducts": 698,
+  "canonicalProducts": 664,
   "queries": 73,
-  "recognizedBrandProducts": 246,
-  "recognizedBrandRatePct": 37.6,
-  "officialBrandGuideProducts": 16,
-  "officialBrandGuideRatePct": 2.4,
+  "recognizedBrandProducts": 263,
+  "recognizedBrandRatePct": 39.6,
+  "officialBrandGuideProducts": 19,
+  "officialBrandGuideRatePct": 2.9,
   "explicitProductSizeProducts": 0,
   "explicitProductSizeRatePct": 0,
   "sourceImageHealth": {
-    "checked": 694,
-    "ok": 637,
-    "failed": 57,
+    "checked": 698,
+    "ok": 669,
+    "failed": 29,
     "statuses": {
-      "200": 641,
-      "400": 23,
+      "200": 673,
       "403": 1,
-      "451": 27,
+      "451": 22,
       "timeout": 2
     },
-    "rate": 0.9178674351585014
+    "rate": 0.9584527220630372
   },
-  "canonicalImageProducts": 600,
-  "canonicalImageRatePct": 91.7,
-  "multiImageProducts": 32,
-  "multiImageRatePct": 4.9,
+  "canonicalImageProducts": 635,
+  "canonicalImageRatePct": 95.6,
+  "multiImageProducts": 31,
+  "multiImageRatePct": 4.7,
   "channelPrefixedDisplayTitles": 0,
   "channelPrefixedDisplayTitleSamples": [],
   "topBrands": [
     {
       "name": "미분류",
-      "count": 408
-    },
-    {
-      "name": "해피프린스",
-      "count": 18
+      "count": 401
     },
     {
       "name": "베네통키즈",
-      "count": 17
+      "count": 22
     },
     {
-      "name": "헤지스키즈",
-      "count": 16
+      "name": "해피프린스",
+      "count": 19
     },
     {
       "name": "밀크베이비",
       "count": 15
     },
     {
-      "name": "빈폴키즈",
+      "name": "헤지스키즈",
       "count": 15
     },
     {
       "name": "휠라키즈",
-      "count": 14
+      "count": 15
     },
     {
       "name": "압소바",
-      "count": 13
+      "count": 14
     },
     {
-      "name": "몽클레르키즈",
-      "count": 11
+      "name": "빈폴키즈",
+      "count": 14
     },
     {
       "name": "블루독베이비",
+      "count": 13
+    },
+    {
+      "name": "달퐁",
       "count": 11
     },
     {
-      "name": "MLB키즈",
-      "count": 11
+      "name": "아가방",
+      "count": 10
+    },
+    {
+      "name": "모이몰른",
+      "count": 10
+    },
+    {
+      "name": "몽클레르키즈",
+      "count": 9
     },
     {
       "name": "에뜨와",
       "count": 9
     },
     {
-      "name": "캉골키즈",
+      "name": "쇼콜라",
       "count": 9
     },
     {
-      "name": "달퐁",
-      "count": 8
-    },
-    {
-      "name": "삠뽀요",
-      "count": 8
+      "name": "MLB키즈",
+      "count": 9
     },
     {
       "name": "페리미츠",
       "count": 8
     },
     {
-      "name": "모이몰른",
+      "name": "캉골키즈",
       "count": 8
     },
     {
-      "name": "아가방",
+      "name": "삠뽀요",
       "count": 7
     },
     {
-      "name": "보보쇼즈",
+      "name": "밍크뮤",
       "count": 6
-    },
-    {
-      "name": "나이키키즈",
-      "count": 5
     }
   ],
   "categories": [
     {
       "name": "상의",
-      "count": 132
+      "count": 127
     },
     {
       "name": "아우터",
-      "count": 124
-    },
-    {
-      "name": "상하복",
-      "count": 88
+      "count": 122
     },
     {
       "name": "하의",
-      "count": 81
+      "count": 89
+    },
+    {
+      "name": "상하복",
+      "count": 86
     },
     {
       "name": "바디수트",
-      "count": 72
+      "count": 81
     },
     {
       "name": "원피스",
-      "count": 60
+      "count": 63
     },
     {
       "name": "기타",
-      "count": 58
+      "count": 60
     },
     {
       "name": "실내복",
-      "count": 39
+      "count": 36
     }
   ],
   "stages": [
     {
       "name": "키즈",
-      "count": 328
+      "count": 317
     },
     {
       "name": "베이비",
-      "count": 196
+      "count": 204
     },
     {
       "name": "유아",
-      "count": 54
+      "count": 59
     },
     {
       "name": "전체",
-      "count": 38
+      "count": 41
     },
     {
       "name": "신생아",
-      "count": 36
+      "count": 40
     },
     {
       "name": "토들러",
-      "count": 2
+      "count": 3
     }
   ]
 }
