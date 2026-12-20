@@ -1,28 +1,28 @@
 {
-  "syncedAt": "2026-12-19T22:49:59.014Z",
+  "syncedAt": "2026-12-20T01:37:55.801Z",
   "sourceProducts": 686,
   "canonicalProducts": 652,
   "queries": 73,
-  "recognizedBrandProducts": 256,
-  "recognizedBrandRatePct": 39.3,
+  "recognizedBrandProducts": 254,
+  "recognizedBrandRatePct": 39,
   "officialBrandGuideProducts": 14,
   "officialBrandGuideRatePct": 2.1,
   "explicitProductSizeProducts": 0,
   "explicitProductSizeRatePct": 0,
   "sourceImageHealth": {
     "checked": 686,
-    "ok": 663,
-    "failed": 23,
+    "ok": 665,
+    "failed": 21,
     "statuses": {
-      "200": 666,
+      "200": 668,
       "403": 1,
-      "451": 18,
+      "451": 16,
       "timeout": 1
     },
-    "rate": 0.9664723032069971
+    "rate": 0.9693877551020408
   },
-  "canonicalImageProducts": 629,
-  "canonicalImageRatePct": 96.5,
+  "canonicalImageProducts": 631,
+  "canonicalImageRatePct": 96.8,
   "multiImageProducts": 30,
   "multiImageRatePct": 4.6,
   "channelPrefixedDisplayTitles": 0,
@@ -30,7 +30,7 @@
   "topBrands": [
     {
       "name": "미분류",
-      "count": 396
+      "count": 398
     },
     {
       "name": "베네통키즈",
@@ -77,11 +77,11 @@
       "count": 10
     },
     {
-      "name": "페리미츠",
-      "count": 9
+      "name": "삠뽀요",
+      "count": 8
     },
     {
-      "name": "삠뽀요",
+      "name": "페리미츠",
       "count": 8
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "name": "보보쇼즈",
-      "count": 7
+      "count": 6
     },
     {
       "name": "아가방",
@@ -116,15 +116,15 @@
     },
     {
       "name": "상의",
-      "count": 131
+      "count": 130
     },
     {
       "name": "하의",
-      "count": 87
+      "count": 88
     },
     {
       "name": "상하복",
-      "count": 81
+      "count": 82
     },
     {
       "name": "바디수트",
@@ -140,7 +140,7 @@
     },
     {
       "name": "실내복",
-      "count": 38
+      "count": 37
     }
   ],
   "stages": [
