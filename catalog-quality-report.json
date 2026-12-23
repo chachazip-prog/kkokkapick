@@ -1,37 +1,36 @@
 {
-  "syncedAt": "2026-12-23T18:29:20.743Z",
-  "sourceProducts": 700,
-  "canonicalProducts": 658,
+  "syncedAt": "2026-12-23T23:48:02.684Z",
+  "sourceProducts": 673,
+  "canonicalProducts": 636,
   "queries": 73,
-  "recognizedBrandProducts": 250,
-  "recognizedBrandRatePct": 38,
+  "recognizedBrandProducts": 238,
+  "recognizedBrandRatePct": 37.4,
   "officialBrandGuideProducts": 13,
   "officialBrandGuideRatePct": 2,
   "explicitProductSizeProducts": 0,
   "explicitProductSizeRatePct": 0,
   "sourceImageHealth": {
-    "checked": 700,
-    "ok": 641,
-    "failed": 59,
+    "checked": 673,
+    "ok": 648,
+    "failed": 25,
     "statuses": {
-      "200": 644,
-      "400": 24,
-      "403": 2,
-      "451": 28,
-      "timeout": 2
+      "200": 651,
+      "403": 1,
+      "451": 20,
+      "timeout": 1
     },
-    "rate": 0.9157142857142857
+    "rate": 0.962852897473997
   },
-  "canonicalImageProducts": 604,
-  "canonicalImageRatePct": 91.8,
-  "multiImageProducts": 34,
+  "canonicalImageProducts": 612,
+  "canonicalImageRatePct": 96.2,
+  "multiImageProducts": 33,
   "multiImageRatePct": 5.2,
   "channelPrefixedDisplayTitles": 0,
   "channelPrefixedDisplayTitleSamples": [],
   "topBrands": [
     {
       "name": "미분류",
-      "count": 408
+      "count": 398
     },
     {
       "name": "베네통키즈",
@@ -39,47 +38,59 @@
     },
     {
       "name": "헤지스키즈",
-      "count": 18
-    },
-    {
-      "name": "해피프린스",
-      "count": 18
-    },
-    {
-      "name": "밀크베이비",
       "count": 16
     },
     {
-      "name": "블루독베이비",
-      "count": 15
+      "name": "해피프린스",
+      "count": 16
     },
     {
       "name": "빈폴키즈",
       "count": 14
     },
     {
+      "name": "밀크베이비",
+      "count": 13
+    },
+    {
       "name": "휠라키즈",
       "count": 13
     },
     {
-      "name": "압소바",
+      "name": "블루독베이비",
       "count": 12
     },
     {
-      "name": "페리미츠",
-      "count": 10
+      "name": "압소바",
+      "count": 11
     },
     {
       "name": "달퐁",
+      "count": 10
+    },
+    {
+      "name": "페리미츠",
       "count": 9
     },
     {
-      "name": "모이몰른",
+      "name": "MLB키즈",
       "count": 9
     },
     {
       "name": "삠뽀요",
       "count": 8
+    },
+    {
+      "name": "모이몰른",
+      "count": 8
+    },
+    {
+      "name": "캉골키즈",
+      "count": 8
+    },
+    {
+      "name": "몽클레르키즈",
+      "count": 7
     },
     {
       "name": "에뜨와",
@@ -90,68 +101,56 @@
       "count": 7
     },
     {
-      "name": "아가방",
-      "count": 6
-    },
-    {
       "name": "나이키키즈",
       "count": 6
     },
     {
-      "name": "캉골키즈",
-      "count": 6
-    },
-    {
-      "name": "MLB키즈",
-      "count": 6
-    },
-    {
-      "name": "아디다스키즈",
+      "name": "아가방",
       "count": 6
     }
   ],
   "categories": [
     {
-      "name": "상의",
-      "count": 125
-    },
-    {
       "name": "아우터",
-      "count": 125
+      "count": 126
     },
     {
-      "name": "상하복",
-      "count": 90
+      "name": "상의",
+      "count": 126
     },
     {
       "name": "하의",
-      "count": 88
+      "count": 85
+    },
+    {
+      "name": "상하복",
+      "count": 83
     },
     {
       "name": "바디수트",
-      "count": 71
-    },
-    {
-      "name": "기타",
-      "count": 63
+      "count": 70
     },
     {
       "name": "원피스",
       "count": 57
     },
     {
+      "name": "기타",
+      "count": 56
+    },
+    {
       "name": "실내복",
-      "count": 39
+      "count": 33
     }
   ],
   "stages": [
     {
       "name": "키즈",
-      "count": 322
+      "count": 314
     },
     {
       "name": "베이비",
-      "count": 209
+      "count": 185
     },
     {
       "name": "유아",
@@ -159,11 +158,11 @@
     },
     {
       "name": "전체",
-      "count": 38
+      "count": 41
     },
     {
       "name": "신생아",
-      "count": 31
+      "count": 38
     },
     {
       "name": "토들러",
