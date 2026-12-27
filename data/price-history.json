@@ -1,32 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:18:49.501Z",
+  "updatedAt": "2026-12-27T06:50:55.253Z",
   "retention": "bounded_demo_events",
   "events": [
-    {
-      "productId": "adpickbiz_d4a4010d",
-      "observedAt": "2026-12-06T18:33:01.063Z",
-      "previousPrice": 228000,
-      "price": 194600,
-      "direction": "down",
-      "changeAmount": -33400
-    },
-    {
-      "productId": "adpickbiz_3673e66f",
-      "observedAt": "2026-12-06T18:33:01.063Z",
-      "previousPrice": 28000,
-      "price": 32000,
-      "direction": "up",
-      "changeAmount": 4000
-    },
-    {
-      "productId": "adpickbiz_ecf41aa",
-      "observedAt": "2026-12-06T18:33:01.063Z",
-      "previousPrice": 40820,
-      "price": 44100,
-      "direction": "up",
-      "changeAmount": 3280
-    },
     {
       "productId": "adpickbiz_471685cd",
       "observedAt": "2026-12-06T18:33:01.063Z",
@@ -8002,6 +7978,30 @@
       "price": 36000,
       "direction": "up",
       "changeAmount": 10800
+    },
+    {
+      "productId": "adpickbiz_cfbdaa07",
+      "observedAt": "2026-12-27T06:50:55.253Z",
+      "previousPrice": 85035,
+      "price": 113411,
+      "direction": "up",
+      "changeAmount": 28376
+    },
+    {
+      "productId": "adpickbiz_559d2230",
+      "observedAt": "2026-12-27T06:50:55.253Z",
+      "previousPrice": 55660,
+      "price": 63240,
+      "direction": "up",
+      "changeAmount": 7580
+    },
+    {
+      "productId": "adpickbiz_60a19547",
+      "observedAt": "2026-12-27T06:50:55.253Z",
+      "previousPrice": 77750,
+      "price": 88350,
+      "direction": "up",
+      "changeAmount": 10600
     }
   ]
 }
