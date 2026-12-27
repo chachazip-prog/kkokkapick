@@ -1,40 +1,40 @@
 {
-  "syncedAt": "2026-12-26T20:46:13.867Z",
-  "sourceProducts": 672,
-  "canonicalProducts": 638,
+  "syncedAt": "2026-12-27T00:18:49.501Z",
+  "sourceProducts": 675,
+  "canonicalProducts": 641,
   "queries": 73,
   "recognizedBrandProducts": 237,
-  "recognizedBrandRatePct": 37.1,
+  "recognizedBrandRatePct": 37,
   "officialBrandGuideProducts": 12,
   "officialBrandGuideRatePct": 1.9,
   "explicitProductSizeProducts": 0,
   "explicitProductSizeRatePct": 0,
   "sourceImageHealth": {
-    "checked": 672,
-    "ok": 650,
+    "checked": 675,
+    "ok": 653,
     "failed": 22,
     "statuses": {
-      "200": 653,
+      "200": 656,
       "403": 1,
       "451": 17,
       "timeout": 1
     },
-    "rate": 0.9672619047619048
+    "rate": 0.9674074074074074
   },
-  "canonicalImageProducts": 616,
+  "canonicalImageProducts": 619,
   "canonicalImageRatePct": 96.6,
   "multiImageProducts": 31,
-  "multiImageRatePct": 4.9,
+  "multiImageRatePct": 4.8,
   "channelPrefixedDisplayTitles": 0,
   "channelPrefixedDisplayTitleSamples": [],
   "topBrands": [
     {
       "name": "미분류",
-      "count": 401
+      "count": 404
     },
     {
       "name": "베네통키즈",
-      "count": 21
+      "count": 22
     },
     {
       "name": "해피프린스",
@@ -112,11 +112,11 @@
   "categories": [
     {
       "name": "상의",
-      "count": 131
+      "count": 132
     },
     {
       "name": "아우터",
-      "count": 123
+      "count": 124
     },
     {
       "name": "하의",
@@ -124,7 +124,7 @@
     },
     {
       "name": "상하복",
-      "count": 78
+      "count": 79
     },
     {
       "name": "바디수트",
@@ -146,7 +146,7 @@
   "stages": [
     {
       "name": "키즈",
-      "count": 308
+      "count": 309
     },
     {
       "name": "베이비",
@@ -154,11 +154,11 @@
     },
     {
       "name": "유아",
-      "count": 52
+      "count": 53
     },
     {
       "name": "전체",
-      "count": 42
+      "count": 43
     },
     {
       "name": "신생아",

@@ -1,8 +1,8 @@
 {
   "storagePolicy": "ttl_cache",
-  "syncedAt": "2026-12-26T20:46:13.867Z",
-  "sourceCount": 672,
-  "productCount": 638,
+  "syncedAt": "2026-12-27T00:18:49.501Z",
+  "sourceCount": 675,
+  "productCount": 641,
   "priceChangeCount": 0,
   "products": [
     {
@@ -175,38 +175,6 @@
       "stage": "베이비"
     },
     {
-      "id": "adpickbiz_38dac5df",
-      "name": "[기타] 골지 컬러풀 반팔 바디슈트 203513 아영 6개월아기옷 (52935592)[이마트몰]",
-      "normalizedName": "기타 골지 컬러풀 반팔 바디슈트 203513 아영 6개월아기옷 52935592 이마트몰",
-      "variant": "컬러",
-      "modelCode": "203513",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761226929",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761226929"
-      ],
-      "category": "바디수트",
-      "query": "아기옷",
-      "offers": [
-        {
-          "merchant": "SSG",
-          "merchantDomain": null,
-          "price": 31590,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r4785615?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_38dac5df"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 31590,
-      "maxPrice": 31590,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "베이비"
-    },
-    {
       "id": "adpickbiz_c5b7454",
       "name": "히키스/싱글 원룸 가습기 속옷 수건 아기옷 미니 빨래 건조대/세탁용품 빨래건조대",
       "normalizedName": "히키스 싱글 원룸 가습기 속옷 수건 아기옷 미니 빨래 건조대 세탁용품 빨래건조대",
@@ -231,6 +199,38 @@
       "offerCount": 1,
       "minPrice": 7840,
       "maxPrice": 7840,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "베이비"
+    },
+    {
+      "id": "adpickbiz_38dac5df",
+      "name": "[기타] 골지 컬러풀 반팔 바디슈트 203513 아영 6개월아기옷 (52935592)[이마트몰]",
+      "normalizedName": "기타 골지 컬러풀 반팔 바디슈트 203513 아영 6개월아기옷 52935592 이마트몰",
+      "variant": "컬러",
+      "modelCode": "203513",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761226929",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761226929"
+      ],
+      "category": "바디수트",
+      "query": "아기옷",
+      "offers": [
+        {
+          "merchant": "SSG",
+          "merchantDomain": null,
+          "price": 31590,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r4785615?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_38dac5df"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 31590,
+      "maxPrice": 31590,
       "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
@@ -2421,38 +2421,6 @@
       "stage": "베이비"
     },
     {
-      "id": "adpickbiz_4d17ce88",
-      "name": "[기프트] 스트라이프베어 아동 민소매 나시 바디슈트 205823",
-      "normalizedName": "기프트 스트라이프베어 아동 민소매 나시 바디슈트 205823",
-      "variant": "",
-      "modelCode": "205823",
-      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1978/S1748399371684.jpg",
-      "imageUrls": [
-        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1978/S1748399371684.jpg"
-      ],
-      "category": "바디수트",
-      "query": "아기 여름옷",
-      "offers": [
-        {
-          "merchant": "교보문고",
-          "merchantDomain": null,
-          "price": 20400,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r5305967?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_4d17ce88"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 20400,
-      "maxPrice": 20400,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "베이비"
-    },
-    {
       "id": "adpickbiz_ae1ea99d",
       "name": "아트박스/알콩단잠 유아잠옷 아기여름옷 여자아이 원피스 파자마",
       "normalizedName": "아트박스 poom 아트박스 알콩단잠 유아잠옷 아기여름옷 여자아이 원피스 파자마",
@@ -2487,6 +2455,38 @@
       "minPrice": 18000,
       "maxPrice": 18430,
       "brand": "알콩단잠",
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "베이비"
+    },
+    {
+      "id": "adpickbiz_4d17ce88",
+      "name": "[기프트] 스트라이프베어 아동 민소매 나시 바디슈트 205823",
+      "normalizedName": "기프트 스트라이프베어 아동 민소매 나시 바디슈트 205823",
+      "variant": "",
+      "modelCode": "205823",
+      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1978/S1748399371684.jpg",
+      "imageUrls": [
+        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1978/S1748399371684.jpg"
+      ],
+      "category": "바디수트",
+      "query": "아기 여름옷",
+      "offers": [
+        {
+          "merchant": "교보문고",
+          "merchantDomain": null,
+          "price": 20400,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r5305967?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_4d17ce88"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 20400,
+      "maxPrice": 20400,
+      "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
@@ -2844,38 +2844,6 @@
       "stage": "베이비"
     },
     {
-      "id": "adpickbiz_9dea73b5",
-      "name": "[압소바] [압소바 25년FW 겨울임신출산선물] 카린 다운 우주복 (A2722206) [A2722206]",
-      "normalizedName": "압소바 압소바 25년fw 겨울임신출산선물 카린 다운 우주복 a2722206 a2722206",
-      "variant": "",
-      "modelCode": "A2722206",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761230653",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761230653"
-      ],
-      "category": "바디수트",
-      "query": "아기 겨울옷",
-      "offers": [
-        {
-          "merchant": "SSG",
-          "merchantDomain": null,
-          "price": 148200,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r4785756?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_9dea73b5"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 148200,
-      "maxPrice": 148200,
-      "brand": "압소바",
-      "fitStatus": "candidate",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "베이비"
-    },
-    {
       "id": "adpickbiz_1704c661",
       "name": "밀크베이비/겨울 특별한날 밍크기모 아기점프수트/의류 바디수트",
       "normalizedName": "밀크베이비 겨울 특별한날 밍크기모 아기점프수트 의류 바디수트",
@@ -2902,6 +2870,38 @@
       "maxPrice": 23920,
       "brand": "밀크베이비",
       "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "베이비"
+    },
+    {
+      "id": "adpickbiz_9dea73b5",
+      "name": "[압소바] [압소바 25년FW 겨울임신출산선물] 카린 다운 우주복 (A2722206) [A2722206]",
+      "normalizedName": "압소바 압소바 25년fw 겨울임신출산선물 카린 다운 우주복 a2722206 a2722206",
+      "variant": "",
+      "modelCode": "A2722206",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761230653",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761230653"
+      ],
+      "category": "바디수트",
+      "query": "아기 겨울옷",
+      "offers": [
+        {
+          "merchant": "SSG",
+          "merchantDomain": null,
+          "price": 148200,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r4785756?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_9dea73b5"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 148200,
+      "maxPrice": 148200,
+      "brand": "압소바",
+      "fitStatus": "candidate",
       "fitSource": null,
       "sizeGuide": null,
       "availableSizes": [],
@@ -3671,38 +3671,6 @@
       "stage": "토들러"
     },
     {
-      "id": "adpickbiz_78e7fb2c",
-      "name": "[A1] 스톤아일랜드 M1S166100005S0040 상의 맨투맨 티셔츠 키즈 아동 M1S166100005S",
-      "normalizedName": "a1 스톤아일랜드 m1s166100005s0040 상의 맨투맨 티셔츠 키즈 아동 m1s166100005s",
-      "variant": "",
-      "modelCode": "M1S166100005S0040",
-      "imageUrl": "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9952836782/small86b586b9ce53256ac9e91ad0e4bb32bd8798df0.jpg?w=1200&fmt=auto",
-      "imageUrls": [
-        "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9952836782/small86b586b9ce53256ac9e91ad0e4bb32bd8798df0.jpg?w=1200&fmt=auto"
-      ],
-      "category": "상의",
-      "query": "아동 티셔츠",
-      "offers": [
-        {
-          "merchant": "필웨이",
-          "merchantDomain": null,
-          "price": 246600,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r6665011?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_78e7fb2c"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 246600,
-      "maxPrice": 246600,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "키즈"
-    },
-    {
       "id": "adpickbiz_183c51f8",
       "name": "베이직 반팔 티셔츠",
       "normalizedName": "베이직 반팔 티셔츠",
@@ -3727,6 +3695,38 @@
       "offerCount": 1,
       "minPrice": 29750,
       "maxPrice": 29750,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
+    },
+    {
+      "id": "adpickbiz_78e7fb2c",
+      "name": "[A1] 스톤아일랜드 M1S166100005S0040 상의 맨투맨 티셔츠 키즈 아동 M1S166100005S",
+      "normalizedName": "a1 스톤아일랜드 m1s166100005s0040 상의 맨투맨 티셔츠 키즈 아동 m1s166100005s",
+      "variant": "",
+      "modelCode": "M1S166100005S0040",
+      "imageUrl": "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9952836782/small86b586b9ce53256ac9e91ad0e4bb32bd8798df0.jpg?w=1200&fmt=auto",
+      "imageUrls": [
+        "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9952836782/small86b586b9ce53256ac9e91ad0e4bb32bd8798df0.jpg?w=1200&fmt=auto"
+      ],
+      "category": "상의",
+      "query": "아동 티셔츠",
+      "offers": [
+        {
+          "merchant": "필웨이",
+          "merchantDomain": null,
+          "price": 246600,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r6665011?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_78e7fb2c"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 246600,
+      "maxPrice": 246600,
       "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
@@ -5410,38 +5410,6 @@
       "stage": "키즈"
     },
     {
-      "id": "adpickbiz_7fbbd738",
-      "name": "[A5] 짐머만 키즈 7340TSS261 티셔츠 여아 키즈 7340TSS261PPSFL",
-      "normalizedName": "a5 짐머만 키즈 7340tss261 티셔츠 여아 키즈 7340tss261ppsfl",
-      "variant": "",
-      "modelCode": "7340TSS261",
-      "imageUrl": "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9951611362/small2b52a2c2a381b66358ff1f9e559b1aba8798df0.jpg?w=1200&fmt=auto",
-      "imageUrls": [
-        "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9951611362/small2b52a2c2a381b66358ff1f9e559b1aba8798df0.jpg?w=1200&fmt=auto"
-      ],
-      "category": "상의",
-      "query": "여아 티셔츠",
-      "offers": [
-        {
-          "merchant": "필웨이",
-          "merchantDomain": null,
-          "price": 357400,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r6660221?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_7fbbd738"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 357400,
-      "maxPrice": 357400,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "키즈"
-    },
-    {
       "id": "adpickbiz_4ce0b6b",
       "name": "피너츠 크루넥 스웨트셔츠",
       "normalizedName": "피너츠 크루넥 스웨트셔츠",
@@ -5472,6 +5440,38 @@
       "sizeGuide": null,
       "availableSizes": [],
       "stage": "전체"
+    },
+    {
+      "id": "adpickbiz_7fbbd738",
+      "name": "[A5] 짐머만 키즈 7340TSS261 티셔츠 여아 키즈 7340TSS261PPSFL",
+      "normalizedName": "a5 짐머만 키즈 7340tss261 티셔츠 여아 키즈 7340tss261ppsfl",
+      "variant": "",
+      "modelCode": "7340TSS261",
+      "imageUrl": "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9951611362/small2b52a2c2a381b66358ff1f9e559b1aba8798df0.jpg?w=1200&fmt=auto",
+      "imageUrls": [
+        "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9951611362/small2b52a2c2a381b66358ff1f9e559b1aba8798df0.jpg?w=1200&fmt=auto"
+      ],
+      "category": "상의",
+      "query": "여아 티셔츠",
+      "offers": [
+        {
+          "merchant": "필웨이",
+          "merchantDomain": null,
+          "price": 357400,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r6660221?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_7fbbd738"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 357400,
+      "maxPrice": 357400,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
     },
     {
       "id": "adpickbiz_55c29b29",
@@ -6146,36 +6146,36 @@
       "stage": "전체"
     },
     {
-      "id": "adpickbiz_d953fcf0",
-      "name": "[당일발송] Ralph Lauren 폴로 랄프로렌 키즈 코튼 포니 로고 반팔 티셔츠",
-      "normalizedName": "당일발송 ralph lauren 폴로 랄프로렌 키즈 코튼 포니 로고 반팔 티셔츠",
+      "id": "adpickbiz_7023aae0",
+      "name": "[봉쁘앙] 봉쁘앙 남아 티셔츠 JERRY W06BTSK00014_170 04A 06A 08A [W06BTSK000143]",
+      "normalizedName": "봉쁘앙 봉쁘앙 남아 티셔츠 jerry w06btsk00014 170 04a 06a 08a w06btsk000143",
       "variant": "",
-      "modelCode": "RALPH",
-      "imageUrl": "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9947609982/smallg28-8386075509178.jpg?w=1200&fmt=auto",
+      "modelCode": "JERRY",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761534606",
       "imageUrls": [
-        "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9947609982/smallg28-8386075509178.jpg?w=1200&fmt=auto"
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761534606"
       ],
       "category": "상의",
       "query": "남아 티셔츠",
       "offers": [
         {
-          "merchant": "필웨이",
+          "merchant": "SSG",
           "merchantDomain": null,
-          "price": 32000,
+          "price": 175850,
           "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r6612211?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_d953fcf0"
+          "affiliateUrl": "https://biz.adpick.co.kr/r4785917?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_7023aae0"
         }
       ],
       "offerCount": 1,
-      "minPrice": 32000,
-      "maxPrice": 32000,
+      "minPrice": 175850,
+      "maxPrice": 175850,
       "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
       "availableSizes": [],
-      "stage": "키즈"
+      "stage": "전체"
     },
     {
       "id": "adpickbiz_a451bf1a",
@@ -6208,6 +6208,38 @@
       "sizeGuide": null,
       "availableSizes": [],
       "stage": "전체"
+    },
+    {
+      "id": "adpickbiz_d953fcf0",
+      "name": "[당일발송] Ralph Lauren 폴로 랄프로렌 키즈 코튼 포니 로고 반팔 티셔츠",
+      "normalizedName": "당일발송 ralph lauren 폴로 랄프로렌 키즈 코튼 포니 로고 반팔 티셔츠",
+      "variant": "",
+      "modelCode": "RALPH",
+      "imageUrl": "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9947609982/smallg28-8386075509178.jpg?w=1200&fmt=auto",
+      "imageUrls": [
+        "https://d1clt9cvsv6atu.cloudfront.net/goods_s3/9947609982/smallg28-8386075509178.jpg?w=1200&fmt=auto"
+      ],
+      "category": "상의",
+      "query": "남아 티셔츠",
+      "offers": [
+        {
+          "merchant": "필웨이",
+          "merchantDomain": null,
+          "price": 32000,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r6612211?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_d953fcf0"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 32000,
+      "maxPrice": 32000,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
     },
     {
       "id": "adpickbiz_ad1d972a",
@@ -6571,38 +6603,6 @@
       "stage": "키즈"
     },
     {
-      "id": "adpickbiz_614c1abf",
-      "name": "베이비맥스 서스펜더 반바지 신사 스타일 남아 상하복 세트 R18035",
-      "normalizedName": "베이비맥스 서스펜더 반바지 신사 스타일 남아 상하복 세트 r18035",
-      "variant": "",
-      "modelCode": "R18035",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761237996",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761237996"
-      ],
-      "category": "상하복",
-      "query": "남아 상하복",
-      "offers": [
-        {
-          "merchant": "보리보리",
-          "merchantDomain": null,
-          "price": 38400,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r5523977?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_614c1abf"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 38400,
-      "maxPrice": 38400,
-      "brand": "베이비맥스",
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "베이비"
-    },
-    {
       "id": "adpickbiz_35491157",
       "name": "[기프트] 코지골지 남아여아 실내외 상하복세트 206057",
       "normalizedName": "기프트 코지골지 남아여아 실내외 상하복세트 206057",
@@ -6635,6 +6635,38 @@
       "stage": "전체"
     },
     {
+      "id": "adpickbiz_614c1abf",
+      "name": "베이비맥스 서스펜더 반바지 신사 스타일 남아 상하복 세트 R18035",
+      "normalizedName": "베이비맥스 서스펜더 반바지 신사 스타일 남아 상하복 세트 r18035",
+      "variant": "",
+      "modelCode": "R18035",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761237996",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761237996"
+      ],
+      "category": "상하복",
+      "query": "남아 상하복",
+      "offers": [
+        {
+          "merchant": "보리보리",
+          "merchantDomain": null,
+          "price": 38400,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r5523977?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_614c1abf"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 38400,
+      "maxPrice": 38400,
+      "brand": "베이비맥스",
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "베이비"
+    },
+    {
       "id": "adpickbiz_800677b3",
       "name": "(키즈)남아 레터 맨투맨 세트_KM15903",
       "normalizedName": "키즈 남아 레터 맨투맨 세트 km15903",
@@ -6659,6 +6691,38 @@
       "offerCount": 1,
       "minPrice": 31200,
       "maxPrice": 31200,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
+    },
+    {
+      "id": "adpickbiz_251b5a3",
+      "name": "미니도우/배니 유아 초등 여아 남아 아동 플리스 상하복/셋업 셋업",
+      "normalizedName": "미니도우 배니 유아 초등 여아 남아 아동 플리스 상하복 셋업 셋업",
+      "variant": "",
+      "modelCode": "",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761238137",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761238137"
+      ],
+      "category": "상하복",
+      "query": "남아 상하복",
+      "offers": [
+        {
+          "merchant": "더블유컨셉코리아",
+          "merchantDomain": null,
+          "price": 41650,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r4796624?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_251b5a3"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 41650,
+      "maxPrice": 41650,
       "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
@@ -6706,38 +6770,6 @@
       "sizeGuide": null,
       "availableSizes": [],
       "stage": "전체"
-    },
-    {
-      "id": "adpickbiz_251b5a3",
-      "name": "미니도우/배니 유아 초등 여아 남아 아동 플리스 상하복/셋업 셋업",
-      "normalizedName": "미니도우 배니 유아 초등 여아 남아 아동 플리스 상하복 셋업 셋업",
-      "variant": "",
-      "modelCode": "",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761238137",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761238137"
-      ],
-      "category": "상하복",
-      "query": "남아 상하복",
-      "offers": [
-        {
-          "merchant": "더블유컨셉코리아",
-          "merchantDomain": null,
-          "price": 41650,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r4796624?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_251b5a3"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 41650,
-      "maxPrice": 41650,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "키즈"
     },
     {
       "id": "adpickbiz_edd4cd27",
@@ -6868,38 +6900,6 @@
       "stage": "키즈"
     },
     {
-      "id": "adpickbiz_b3fb4a51",
-      "name": "[기프트] 쥬라기마을 아동 긴팔 티셔츠 공룡 남아맨투맨 205292",
-      "normalizedName": "기프트 쥬라기마을 아동 긴팔 티셔츠 공룡 남아맨투맨 205292",
-      "variant": "",
-      "modelCode": "205292",
-      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1087/S1707979792490.jpg",
-      "imageUrls": [
-        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1087/S1707979792490.jpg"
-      ],
-      "category": "상의",
-      "query": "아동 맨투맨",
-      "offers": [
-        {
-          "merchant": "교보문고",
-          "merchantDomain": null,
-          "price": 18400,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r5393963?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_b3fb4a51"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 18400,
-      "maxPrice": 18400,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "키즈"
-    },
-    {
       "id": "adpickbiz_d252bd31",
       "name": "헤지스 키즈 해리 맨투맨 브라운 HSTS5FK03W2",
       "normalizedName": "헤지스 키즈 해리 맨투맨 브라운 hsts5fk03w2",
@@ -6925,6 +6925,38 @@
       "minPrice": 49050,
       "maxPrice": 49050,
       "brand": "헤지스키즈",
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
+    },
+    {
+      "id": "adpickbiz_b3fb4a51",
+      "name": "[기프트] 쥬라기마을 아동 긴팔 티셔츠 공룡 남아맨투맨 205292",
+      "normalizedName": "기프트 쥬라기마을 아동 긴팔 티셔츠 공룡 남아맨투맨 205292",
+      "variant": "",
+      "modelCode": "205292",
+      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1087/S1707979792490.jpg",
+      "imageUrls": [
+        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1087/S1707979792490.jpg"
+      ],
+      "category": "상의",
+      "query": "아동 맨투맨",
+      "offers": [
+        {
+          "merchant": "교보문고",
+          "merchantDomain": null,
+          "price": 18400,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r5393963?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_b3fb4a51"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 18400,
+      "maxPrice": 18400,
+      "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
@@ -6964,38 +6996,6 @@
       "stage": "키즈"
     },
     {
-      "id": "adpickbiz_228e2b54",
-      "name": "메종키츠네/[프리미엄샵]/메종키츠네 MQUJS00KMBIS4 0413 폭스 헤드 패치 아동 맨투맨/키즈 의류",
-      "normalizedName": "메종키츠네 프리미엄샵 메종키츠네 mqujs00kmbis4 0413 폭스 헤드 패치 아동 맨투맨 키즈 의류",
-      "variant": "",
-      "modelCode": "MQUJS00KMBIS4",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761238480",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761238480"
-      ],
-      "category": "상의",
-      "query": "아동 맨투맨",
-      "offers": [
-        {
-          "merchant": "더블유컨셉코리아",
-          "merchantDomain": null,
-          "price": 129000,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r6378609?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_228e2b54"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 129000,
-      "maxPrice": 129000,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "키즈"
-    },
-    {
       "id": "adpickbiz_f894bd82",
       "name": "[펜디] [명품] 펜디 JUH108 5V0 F0QG0 아동 맨투맨[이마트몰] [[명품] 펜디 JUH108 5V0 F0QG0 아동 맨투맨]",
       "normalizedName": "펜디 명품 펜디 juh108 5v0 f0qg0 아동 맨투맨 이마트몰 명품 펜디 juh108 5v0 f0qg0 아동 맨투맨",
@@ -7020,6 +7020,38 @@
       "offerCount": 1,
       "minPrice": 282400,
       "maxPrice": 282400,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
+    },
+    {
+      "id": "adpickbiz_228e2b54",
+      "name": "메종키츠네/[프리미엄샵]/메종키츠네 MQUJS00KMBIS4 0413 폭스 헤드 패치 아동 맨투맨/키즈 의류",
+      "normalizedName": "메종키츠네 프리미엄샵 메종키츠네 mqujs00kmbis4 0413 폭스 헤드 패치 아동 맨투맨 키즈 의류",
+      "variant": "",
+      "modelCode": "MQUJS00KMBIS4",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761238480",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761238480"
+      ],
+      "category": "상의",
+      "query": "아동 맨투맨",
+      "offers": [
+        {
+          "merchant": "더블유컨셉코리아",
+          "merchantDomain": null,
+          "price": 129000,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r6378609?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_228e2b54"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 129000,
+      "maxPrice": 129000,
       "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
@@ -8239,38 +8271,6 @@
       "stage": "신생아"
     },
     {
-      "id": "adpickbiz_a77a112e",
-      "name": "[기프트] 위드오가닉 바디수트 구성 신생아 10종 출산선물세트",
-      "normalizedName": "기프트 위드오가닉 바디수트 구성 신생아 10종 출산선물세트",
-      "variant": "10종",
-      "modelCode": "",
-      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1290/hot1778828682922.jpg",
-      "imageUrls": [
-        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1290/hot1778828682922.jpg"
-      ],
-      "category": "바디수트",
-      "query": "신생아 바디수트",
-      "offers": [
-        {
-          "merchant": "교보문고",
-          "merchantDomain": null,
-          "price": 62000,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r5996167?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_a77a112e"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 62000,
-      "maxPrice": 62000,
-      "brand": "위드오가닉",
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "신생아"
-    },
-    {
       "id": "adpickbiz_79a5f131",
       "name": "베베드피노 신생아 로즈 올 오버 바디수트 세트_BP61SE004",
       "normalizedName": "베베드피노 신생아 로즈 올 오버 바디수트 세트 bp61se004",
@@ -8296,6 +8296,38 @@
       "minPrice": 49680,
       "maxPrice": 49680,
       "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "신생아"
+    },
+    {
+      "id": "adpickbiz_a77a112e",
+      "name": "[기프트] 위드오가닉 바디수트 구성 신생아 10종 출산선물세트",
+      "normalizedName": "기프트 위드오가닉 바디수트 구성 신생아 10종 출산선물세트",
+      "variant": "10종",
+      "modelCode": "",
+      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1290/hot1778828682922.jpg",
+      "imageUrls": [
+        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1290/hot1778828682922.jpg"
+      ],
+      "category": "바디수트",
+      "query": "신생아 바디수트",
+      "offers": [
+        {
+          "merchant": "교보문고",
+          "merchantDomain": null,
+          "price": 62000,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r5996167?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_a77a112e"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 62000,
+      "maxPrice": 62000,
+      "brand": "위드오가닉",
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
@@ -8436,38 +8468,6 @@
       "stage": "신생아"
     },
     {
-      "id": "adpickbiz_56b7f79c",
-      "name": "콩제슬래드/베이직 신생아 바디수트 KUBI/의류 바디수트",
-      "normalizedName": "콩제슬래드 베이직 신생아 바디수트 kubi 의류 바디수트",
-      "variant": "",
-      "modelCode": "",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761240979",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761240979"
-      ],
-      "category": "바디수트",
-      "query": "신생아 바디수트",
-      "offers": [
-        {
-          "merchant": "더블유컨셉코리아",
-          "merchantDomain": null,
-          "price": 65900,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r4716139?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_56b7f79c"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 65900,
-      "maxPrice": 65900,
-      "brand": "콩제슬래드",
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "신생아"
-    },
-    {
       "id": "adpickbiz_1f099c94",
       "name": "[콩제슬래드] 국내공식 콩제슬래드 베이직 신생아 바디수트 STRIPE BLUIE [KS103703STRIPEBLUIE]",
       "normalizedName": "콩제슬래드 국내 콩제슬래드 베이직 신생아 바디수트 stripe bluie ks103703stripebluie",
@@ -8492,6 +8492,38 @@
       "offerCount": 1,
       "minPrice": 54566,
       "maxPrice": 54566,
+      "brand": "콩제슬래드",
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "신생아"
+    },
+    {
+      "id": "adpickbiz_56b7f79c",
+      "name": "콩제슬래드/베이직 신생아 바디수트 KUBI/의류 바디수트",
+      "normalizedName": "콩제슬래드 베이직 신생아 바디수트 kubi 의류 바디수트",
+      "variant": "",
+      "modelCode": "",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761240979",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761240979"
+      ],
+      "category": "바디수트",
+      "query": "신생아 바디수트",
+      "offers": [
+        {
+          "merchant": "더블유컨셉코리아",
+          "merchantDomain": null,
+          "price": 65900,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r4716139?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_56b7f79c"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 65900,
+      "maxPrice": 65900,
       "brand": "콩제슬래드",
       "fitStatus": "unverified",
       "fitSource": null,
@@ -8697,38 +8729,6 @@
       "stage": "신생아"
     },
     {
-      "id": "adpickbiz_a9cccdde",
-      "name": "[기프트] 오가닉 신생아 사계절 바디수트_아기말",
-      "normalizedName": "기프트 오가닉 신생아 사계절 바디수트 아기말",
-      "variant": "",
-      "modelCode": "",
-      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1321/hot1764132237610.jpg",
-      "imageUrls": [
-        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1321/hot1764132237610.jpg"
-      ],
-      "category": "바디수트",
-      "query": "신생아 바디수트",
-      "offers": [
-        {
-          "merchant": "교보문고",
-          "merchantDomain": null,
-          "price": 19800,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r5306285?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_a9cccdde"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 19800,
-      "maxPrice": 19800,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "신생아"
-    },
-    {
       "id": "adpickbiz_751b3809",
       "name": "이키 오가닉 3종세트 신생아 바디슈트+모자+손싸개",
       "normalizedName": "이키 오가닉 3종세트 신생아 바디슈트 모자 손싸개",
@@ -8753,6 +8753,38 @@
       "offerCount": 1,
       "minPrice": 24300,
       "maxPrice": 24300,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "신생아"
+    },
+    {
+      "id": "adpickbiz_a9cccdde",
+      "name": "[기프트] 오가닉 신생아 사계절 바디수트_아기말",
+      "normalizedName": "기프트 오가닉 신생아 사계절 바디수트 아기말",
+      "variant": "",
+      "modelCode": "",
+      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1321/hot1764132237610.jpg",
+      "imageUrls": [
+        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1321/hot1764132237610.jpg"
+      ],
+      "category": "바디수트",
+      "query": "신생아 바디수트",
+      "offers": [
+        {
+          "merchant": "교보문고",
+          "merchantDomain": null,
+          "price": 19800,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r5306285?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_a9cccdde"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 19800,
+      "maxPrice": 19800,
       "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
@@ -8793,38 +8825,6 @@
       "stage": "신생아"
     },
     {
-      "id": "adpickbiz_673df2d2",
-      "name": "아트박스 POOM 아트박스/엠케이 꼬깔베어스냅 유아 신생아 순면긴팔배냇우주복 205349",
-      "normalizedName": "아트박스 poom 아트박스 엠케이 꼬깔베어스냅 유아 신생아 순면긴팔배냇우주복 205349",
-      "variant": "",
-      "modelCode": "205349",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761241100",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761241100"
-      ],
-      "category": "바디수트",
-      "query": "신생아 우주복",
-      "offers": [
-        {
-          "merchant": "보리보리",
-          "merchantDomain": null,
-          "price": 13050,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r4734762?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_673df2d2"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 13050,
-      "maxPrice": 13050,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "신생아"
-    },
-    {
       "id": "adpickbiz_a1da1136",
       "name": "[기프트] [위드오가닉] 오가닉 신생아 7부우주복 아기모빌",
       "normalizedName": "기프트 위드오가닉 오가닉 신생아 7부우주복 아기모빌",
@@ -8850,6 +8850,38 @@
       "minPrice": 29800,
       "maxPrice": 29800,
       "brand": "위드오가닉",
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "신생아"
+    },
+    {
+      "id": "adpickbiz_673df2d2",
+      "name": "아트박스 POOM 아트박스/엠케이 꼬깔베어스냅 유아 신생아 순면긴팔배냇우주복 205349",
+      "normalizedName": "아트박스 poom 아트박스 엠케이 꼬깔베어스냅 유아 신생아 순면긴팔배냇우주복 205349",
+      "variant": "",
+      "modelCode": "205349",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761241100",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761241100"
+      ],
+      "category": "바디수트",
+      "query": "신생아 우주복",
+      "offers": [
+        {
+          "merchant": "보리보리",
+          "merchantDomain": null,
+          "price": 13050,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r4734762?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_673df2d2"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 13050,
+      "maxPrice": 13050,
+      "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
@@ -10681,38 +10713,6 @@
       "stage": "베이비"
     },
     {
-      "id": "adpickbiz_6ad66938",
-      "name": "해피프린스 에스핀 코듀로이 아기 바지",
-      "normalizedName": "해피프린스 에스핀 코듀로이 아기 바지",
-      "variant": "",
-      "modelCode": "",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761244272",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761244272"
-      ],
-      "category": "하의",
-      "query": "아기 바지",
-      "offers": [
-        {
-          "merchant": "보리보리",
-          "merchantDomain": null,
-          "price": 15300,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r4862502?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_6ad66938"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 15300,
-      "maxPrice": 15300,
-      "brand": "해피프린스",
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "베이비"
-    },
-    {
       "id": "adpickbiz_ca33b06a",
       "name": "[기프트] 오가닉 신생아 9부바지_아기말",
       "normalizedName": "기프트 오가닉 신생아 9부바지 아기말",
@@ -10743,6 +10743,38 @@
       "sizeGuide": null,
       "availableSizes": [],
       "stage": "신생아"
+    },
+    {
+      "id": "adpickbiz_6ad66938",
+      "name": "해피프린스 에스핀 코듀로이 아기 바지",
+      "normalizedName": "해피프린스 에스핀 코듀로이 아기 바지",
+      "variant": "",
+      "modelCode": "",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761244272",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761244272"
+      ],
+      "category": "하의",
+      "query": "아기 바지",
+      "offers": [
+        {
+          "merchant": "보리보리",
+          "merchantDomain": null,
+          "price": 15300,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r4862502?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_6ad66938"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 15300,
+      "maxPrice": 15300,
+      "brand": "해피프린스",
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "베이비"
     },
     {
       "id": "adpickbiz_5d203b27",
@@ -11040,38 +11072,6 @@
       "stage": "베이비"
     },
     {
-      "id": "adpickbiz_44ac281d",
-      "name": "해피프린스 쥬히 5부 아기 레깅스",
-      "normalizedName": "해피프린스 쥬히 5부 아기 레깅스",
-      "variant": "",
-      "modelCode": "",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761244754",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761244754"
-      ],
-      "category": "하의",
-      "query": "아기 레깅스",
-      "offers": [
-        {
-          "merchant": "보리보리",
-          "merchantDomain": null,
-          "price": 13300,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r4812353?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_44ac281d"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 13300,
-      "maxPrice": 13300,
-      "brand": "해피프린스",
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "베이비"
-    },
-    {
       "id": "adpickbiz_1e84cec8",
       "name": "[기프트] 아동 면타이즈 유아양말 장목양말 아동타이즈 유아레깅스(WFPBUEQ)",
       "normalizedName": "기프트 아동 면타이즈 유아양말 장목양말 아동타이즈 유아레깅스 wfpbueq",
@@ -11097,6 +11097,38 @@
       "minPrice": 10600,
       "maxPrice": 10600,
       "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "베이비"
+    },
+    {
+      "id": "adpickbiz_44ac281d",
+      "name": "해피프린스 쥬히 5부 아기 레깅스",
+      "normalizedName": "해피프린스 쥬히 5부 아기 레깅스",
+      "variant": "",
+      "modelCode": "",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761244754",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761244754"
+      ],
+      "category": "하의",
+      "query": "아기 레깅스",
+      "offers": [
+        {
+          "merchant": "보리보리",
+          "merchantDomain": null,
+          "price": 13300,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r4812353?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_44ac281d"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 13300,
+      "maxPrice": 13300,
+      "brand": "해피프린스",
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
@@ -11459,10 +11491,8 @@
       "normalizedName": "노블엔젤 신상추가 여아원피스 유아원피스 여아드레스 공주드레스 상하복",
       "variant": "",
       "modelCode": "",
-      "imageUrl": "https://cdn.011st.com/11dims/resize/300/11src/product/225802158/B.jpg?22000000",
-      "imageUrls": [
-        "https://cdn.011st.com/11dims/resize/300/11src/product/225802158/B.jpg?22000000"
-      ],
+      "imageUrl": null,
+      "imageUrls": [],
       "category": "상하복",
       "query": "아기 원피스",
       "offers": [
@@ -11907,8 +11937,10 @@
       "normalizedName": "발레용품모음 발레슈즈 타이즈 스타킹 니트 가디건 볼레로 워모 가방 악세사리 유아 아동 어린이 여아 남아 발레복 튜튜 쉬폰 레오타드",
       "variant": "",
       "modelCode": "",
-      "imageUrl": null,
-      "imageUrls": [],
+      "imageUrl": "https://cdn.011st.com/11dims/resize/300/11src/product/350387797/B.jpg?844000000",
+      "imageUrls": [
+        "https://cdn.011st.com/11dims/resize/300/11src/product/350387797/B.jpg?844000000"
+      ],
       "category": "아우터",
       "query": "아기 가디건",
       "offers": [
@@ -11964,38 +11996,6 @@
       "stage": "베이비"
     },
     {
-      "id": "adpickbiz_b3415c3a",
-      "name": "밀크베이비/레이첼 자카드 유아가디건/아우터 가디건/베스트",
-      "normalizedName": "밀크베이비 레이첼 자카드 유아가디건 아우터 가디건 베스트",
-      "variant": "",
-      "modelCode": "",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761245516",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761245516"
-      ],
-      "category": "아우터",
-      "query": "아기 가디건",
-      "offers": [
-        {
-          "merchant": "더블유컨셉코리아",
-          "merchantDomain": null,
-          "price": 16720,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r6371635?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_b3415c3a"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 16720,
-      "maxPrice": 16720,
-      "brand": "밀크베이비",
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "베이비"
-    },
-    {
       "id": "adpickbiz_47b555f4",
       "name": "[해피프린스] 로완 니트 아기 가디건_P436962147[이마트몰]",
       "normalizedName": "해피프린스 로완 니트 아기 가디건 p436962147 이마트몰",
@@ -12021,6 +12021,38 @@
       "minPrice": 34400,
       "maxPrice": 34400,
       "brand": "해피프린스",
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "베이비"
+    },
+    {
+      "id": "adpickbiz_b3415c3a",
+      "name": "밀크베이비/레이첼 자카드 유아가디건/아우터 가디건/베스트",
+      "normalizedName": "밀크베이비 레이첼 자카드 유아가디건 아우터 가디건 베스트",
+      "variant": "",
+      "modelCode": "",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761245516",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761245516"
+      ],
+      "category": "아우터",
+      "query": "아기 가디건",
+      "offers": [
+        {
+          "merchant": "더블유컨셉코리아",
+          "merchantDomain": null,
+          "price": 16720,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r6371635?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_b3415c3a"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 16720,
+      "maxPrice": 16720,
+      "brand": "밀크베이비",
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
@@ -12599,6 +12631,38 @@
       "stage": "유아"
     },
     {
+      "id": "adpickbiz_397561f4",
+      "name": "유아 하루 일과 생활습관 칭찬스티커판 25종 PDF",
+      "normalizedName": "유아 하루 일과 생활습관 칭찬스티커판 25종 pdf",
+      "variant": "25종",
+      "modelCode": "",
+      "imageUrl": "https://static.cdn.kmong.com/gigs/QxAvU1797728901.jpg",
+      "imageUrls": [
+        "https://static.cdn.kmong.com/gigs/QxAvU1797728901.jpg"
+      ],
+      "category": "상하복",
+      "query": "유아 상하복",
+      "offers": [
+        {
+          "merchant": "크몽",
+          "merchantDomain": null,
+          "price": 5000,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r6656390?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_397561f4"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 5000,
+      "maxPrice": 5000,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "유아"
+    },
+    {
       "id": "adpickbiz_f2601353",
       "name": "TNOXUS151_유아벨라바디슈트트왈드바디슈트B2종",
       "normalizedName": "tnoxus151 유아벨라바디슈트트왈드바디슈트b2종",
@@ -13048,38 +13112,6 @@
       "stage": "베이비"
     },
     {
-      "id": "adpickbiz_9987e7ad",
-      "name": "[기프트] 디즈니 베이비푸우 순면 맨투맨 (레드)",
-      "normalizedName": "기프트 디즈니 베이비푸우 순면 맨투맨 레드",
-      "variant": "",
-      "modelCode": "",
-      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1635/S1791956875890.jpg",
-      "imageUrls": [
-        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1635/S1791956875890.jpg"
-      ],
-      "category": "상의",
-      "query": "유아 맨투맨",
-      "offers": [
-        {
-          "merchant": "교보문고",
-          "merchantDomain": null,
-          "price": 22000,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r5486111?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_9987e7ad"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 22000,
-      "maxPrice": 22000,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "베이비"
-    },
-    {
       "id": "adpickbiz_a1fc625c",
       "name": "삠뽀요 포비 유아 키즈 맨투맨 티셔츠",
       "normalizedName": "삠뽀요 포비 유아 키즈 맨투맨 티셔츠",
@@ -13119,6 +13151,38 @@
       "sizeGuide": null,
       "availableSizes": [],
       "stage": "키즈"
+    },
+    {
+      "id": "adpickbiz_9987e7ad",
+      "name": "[기프트] 디즈니 베이비푸우 순면 맨투맨 (레드)",
+      "normalizedName": "기프트 디즈니 베이비푸우 순면 맨투맨 레드",
+      "variant": "",
+      "modelCode": "",
+      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1635/S1791956875890.jpg",
+      "imageUrls": [
+        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1635/S1791956875890.jpg"
+      ],
+      "category": "상의",
+      "query": "유아 맨투맨",
+      "offers": [
+        {
+          "merchant": "교보문고",
+          "merchantDomain": null,
+          "price": 22000,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r5486111?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_9987e7ad"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 22000,
+      "maxPrice": 22000,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "베이비"
     },
     {
       "id": "adpickbiz_1b267db0",
@@ -13830,38 +13894,6 @@
       "stage": "유아"
     },
     {
-      "id": "adpickbiz_b4c797da",
-      "name": "유아 4세-6세 국민서관 그림동화 23권 패키지 C세트(전23권)/빛나는별이될거야.바닷가마을의제빵사.바지안입을래요.디노야.난잃어버린개가아니야.부끄꼬미 외/국민서/(set11047)",
-      "normalizedName": "유아 4세 6세 국민서관 그림동화 23권 패키지 c세트 전23권 빛나는별이될거야.바닷가마을의제빵사.바지안입을래요.디노야.난잃어버린개가아니야.부끄꼬미 외 국민서 set11047",
-      "variant": "",
-      "modelCode": "SET11047",
-      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/7051821010800.jpg",
-      "imageUrls": [
-        "https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/7051821010800.jpg"
-      ],
-      "category": "하의",
-      "query": "유아 바지",
-      "offers": [
-        {
-          "merchant": "교보문고",
-          "merchantDomain": null,
-          "price": 290700,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r5840031?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_b4c797da"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 290700,
-      "maxPrice": 290700,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "유아"
-    },
-    {
       "id": "adpickbiz_6cc4df2a",
       "name": "모이몰른 유아바지 페인팅패딩오버올팬츠 M234OVB18P",
       "normalizedName": "모이몰른 유아바지 페인팅패딩오버올팬츠 m234ovb18p",
@@ -13887,6 +13919,38 @@
       "minPrice": 32040,
       "maxPrice": 32040,
       "brand": "모이몰른",
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "유아"
+    },
+    {
+      "id": "adpickbiz_b4c797da",
+      "name": "유아 4세-6세 국민서관 그림동화 23권 패키지 C세트(전23권)/빛나는별이될거야.바닷가마을의제빵사.바지안입을래요.디노야.난잃어버린개가아니야.부끄꼬미 외/국민서/(set11047)",
+      "normalizedName": "유아 4세 6세 국민서관 그림동화 23권 패키지 c세트 전23권 빛나는별이될거야.바닷가마을의제빵사.바지안입을래요.디노야.난잃어버린개가아니야.부끄꼬미 외 국민서 set11047",
+      "variant": "",
+      "modelCode": "SET11047",
+      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/7051821010800.jpg",
+      "imageUrls": [
+        "https://contents.kyobobook.co.kr/sih/fit-in/200x0/pdt/7051821010800.jpg"
+      ],
+      "category": "하의",
+      "query": "유아 바지",
+      "offers": [
+        {
+          "merchant": "교보문고",
+          "merchantDomain": null,
+          "price": 290700,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r5840031?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_b4c797da"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 290700,
+      "maxPrice": 290700,
+      "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
@@ -15300,38 +15364,6 @@
       "stage": "유아"
     },
     {
-      "id": "adpickbiz_1b72265f",
-      "name": "[룩캐스트] 베이비 알파카 트위드 자켓 / BABY ALPACA TWEED JACKET_2colors[이마트몰] [23FWJK007]",
-      "normalizedName": "룩캐스트 베이비 알파카 트위드 자켓 baby alpaca tweed jacket 2colors 이마트몰 23fwjk007",
-      "variant": "",
-      "modelCode": "ALPACA",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761251047",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761251047"
-      ],
-      "category": "아우터",
-      "query": "유아 자켓",
-      "offers": [
-        {
-          "merchant": "SSG",
-          "merchantDomain": null,
-          "price": 185910,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r4734938?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_1b72265f"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 185910,
-      "maxPrice": 185910,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "베이비"
-    },
-    {
       "id": "adpickbiz_3e40eacc",
       "name": "삠뽀요/푸키 유아 키즈 데님 자켓/아우터 자켓/코트",
       "normalizedName": "삠뽀요 푸키 유아 키즈 데님 자켓 아우터 자켓 코트",
@@ -15362,6 +15394,38 @@
       "sizeGuide": null,
       "availableSizes": [],
       "stage": "키즈"
+    },
+    {
+      "id": "adpickbiz_1b72265f",
+      "name": "[룩캐스트] 베이비 알파카 트위드 자켓 / BABY ALPACA TWEED JACKET_2colors[이마트몰] [23FWJK007]",
+      "normalizedName": "룩캐스트 베이비 알파카 트위드 자켓 baby alpaca tweed jacket 2colors 이마트몰 23fwjk007",
+      "variant": "",
+      "modelCode": "ALPACA",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761251047",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761251047"
+      ],
+      "category": "아우터",
+      "query": "유아 자켓",
+      "offers": [
+        {
+          "merchant": "SSG",
+          "merchantDomain": null,
+          "price": 185910,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r4734938?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_1b72265f"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 185910,
+      "maxPrice": 185910,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "베이비"
     },
     {
       "id": "adpickbiz_8f9c8636",
@@ -16139,38 +16203,6 @@
       "stage": "키즈"
     },
     {
-      "id": "adpickbiz_d7024929",
-      "name": "[기프트] 포켓컬러 긴팔 면 남방 긴팔 카라셔츠 205639",
-      "normalizedName": "기프트 포켓컬러 긴팔 면 남방 긴팔 카라셔츠 205639",
-      "variant": "컬러",
-      "modelCode": "205639",
-      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1692/S1742948785917.jpg",
-      "imageUrls": [
-        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1692/S1742948785917.jpg"
-      ],
-      "category": "상의",
-      "query": "키즈 셔츠",
-      "offers": [
-        {
-          "merchant": "교보문고",
-          "merchantDomain": null,
-          "price": 19800,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r6347518?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_d7024929"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 19800,
-      "maxPrice": 19800,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "키즈"
-    },
-    {
       "id": "adpickbiz_1cf4d6b0",
       "name": "헤지스 키즈 데님 셔츠 블루 HSSH5FK05B2",
       "normalizedName": "헤지스 키즈 데님 셔츠 블루 hssh5fk05b2",
@@ -16196,6 +16228,38 @@
       "minPrice": 58050,
       "maxPrice": 58050,
       "brand": "헤지스키즈",
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
+    },
+    {
+      "id": "adpickbiz_d7024929",
+      "name": "[기프트] 포켓컬러 긴팔 면 남방 긴팔 카라셔츠 205639",
+      "normalizedName": "기프트 포켓컬러 긴팔 면 남방 긴팔 카라셔츠 205639",
+      "variant": "컬러",
+      "modelCode": "205639",
+      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1692/S1742948785917.jpg",
+      "imageUrls": [
+        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1692/S1742948785917.jpg"
+      ],
+      "category": "상의",
+      "query": "키즈 셔츠",
+      "offers": [
+        {
+          "merchant": "교보문고",
+          "merchantDomain": null,
+          "price": 19800,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r6347518?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_d7024929"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 19800,
+      "maxPrice": 19800,
+      "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
@@ -16587,38 +16651,6 @@
       "stage": "키즈"
     },
     {
-      "id": "adpickbiz_51e18a1c",
-      "name": "[기프트] 기모 말랑모찌 남아여아 배앓이방지 레깅스 206324",
-      "normalizedName": "기프트 기모 말랑모찌 남아여아 배앓이방지 레깅스 206324",
-      "variant": "",
-      "modelCode": "206324",
-      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1850/S1795412352209.jpg",
-      "imageUrls": [
-        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1850/S1795412352209.jpg"
-      ],
-      "category": "하의",
-      "query": "키즈 레깅스",
-      "offers": [
-        {
-          "merchant": "교보문고",
-          "merchantDomain": null,
-          "price": 15200,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r6234642?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_51e18a1c"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 15200,
-      "maxPrice": 15200,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "키즈"
-    },
-    {
       "id": "adpickbiz_3b054582",
       "name": "월튼키즈 골지부츠컷샤레깅스 _S",
       "normalizedName": "월튼키즈 골지부츠컷샤레깅스 s",
@@ -16643,6 +16675,38 @@
       "offerCount": 1,
       "minPrice": 17900,
       "maxPrice": 17900,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
+    },
+    {
+      "id": "adpickbiz_51e18a1c",
+      "name": "[기프트] 기모 말랑모찌 남아여아 배앓이방지 레깅스 206324",
+      "normalizedName": "기프트 기모 말랑모찌 남아여아 배앓이방지 레깅스 206324",
+      "variant": "",
+      "modelCode": "206324",
+      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1850/S1795412352209.jpg",
+      "imageUrls": [
+        "https://contents.kyobobook.co.kr/sih/fit-in/400x0/gift/pdt/1850/S1795412352209.jpg"
+      ],
+      "category": "하의",
+      "query": "키즈 레깅스",
+      "offers": [
+        {
+          "merchant": "교보문고",
+          "merchantDomain": null,
+          "price": 15200,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r6234642?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_51e18a1c"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 15200,
+      "maxPrice": 15200,
       "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
@@ -16779,38 +16843,6 @@
       "stage": "키즈"
     },
     {
-      "id": "adpickbiz_5f238fe1",
-      "name": "로고 레깅스",
-      "normalizedName": "로고 레깅스",
-      "variant": "",
-      "modelCode": "",
-      "imageUrl": "https://cdn.hfashionmall.com/goods/THBR/25/03/28/GM0125032891275_1_ORGINL_1755759518137.jpg?RS=600x600&AR=0&CS=400x600",
-      "imageUrls": [
-        "https://cdn.hfashionmall.com/goods/THBR/25/03/28/GM0125032891275_1_ORGINL_1755759518137.jpg?RS=600x600&AR=0&CS=400x600"
-      ],
-      "category": "하의",
-      "query": "키즈 레깅스",
-      "offers": [
-        {
-          "merchant": "H패션몰",
-          "merchantDomain": null,
-          "price": 37920,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r5306792?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_5f238fe1"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 37920,
-      "maxPrice": 37920,
-      "brand": null,
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "키즈"
-    },
-    {
       "id": "adpickbiz_b9898a6e",
       "name": "[A5] 모스키노 키즈 HDQ01TLBA00 키즈 레깅스 여아 키즈 HDQ01TLBA0050533",
       "normalizedName": "a5 모스키노 키즈 hdq01tlba00 키즈 레깅스 여아 키즈 hdq01tlba0050533",
@@ -16835,6 +16867,38 @@
       "offerCount": 1,
       "minPrice": 108900,
       "maxPrice": 108900,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
+    },
+    {
+      "id": "adpickbiz_5f238fe1",
+      "name": "로고 레깅스",
+      "normalizedName": "로고 레깅스",
+      "variant": "",
+      "modelCode": "",
+      "imageUrl": "https://cdn.hfashionmall.com/goods/THBR/25/03/28/GM0125032891275_1_ORGINL_1755759518137.jpg?RS=600x600&AR=0&CS=400x600",
+      "imageUrls": [
+        "https://cdn.hfashionmall.com/goods/THBR/25/03/28/GM0125032891275_1_ORGINL_1755759518137.jpg?RS=600x600&AR=0&CS=400x600"
+      ],
+      "category": "하의",
+      "query": "키즈 레깅스",
+      "offers": [
+        {
+          "merchant": "H패션몰",
+          "merchantDomain": null,
+          "price": 37920,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r5306792?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_5f238fe1"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 37920,
+      "maxPrice": 37920,
       "brand": null,
       "fitStatus": "unverified",
       "fitSource": null,
@@ -17821,6 +17885,38 @@
       "stage": "키즈"
     },
     {
+      "id": "adpickbiz_54dbb8ce",
+      "name": "키즈 정보형 쇼츠 릴스 제작 - 자막 BGM 썸네일까지",
+      "normalizedName": "키즈 정보형 쇼츠 릴스 제작 자막 bgm 썸네일까지",
+      "variant": "",
+      "modelCode": "",
+      "imageUrl": "https://static.cdn.kmong.com/gigs/PSIog1795765154.jpg",
+      "imageUrls": [
+        "https://static.cdn.kmong.com/gigs/PSIog1795765154.jpg"
+      ],
+      "category": "아우터",
+      "query": "키즈 자켓",
+      "offers": [
+        {
+          "merchant": "크몽",
+          "merchantDomain": null,
+          "price": 35000,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r6207255?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_54dbb8ce"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 35000,
+      "maxPrice": 35000,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
+    },
+    {
       "id": "adpickbiz_471685cd",
       "name": "레노마 키즈 여아 렉스퍼 자켓 (R2442J078)",
       "normalizedName": "레노마 키즈 여아 렉스퍼 자켓 r2442j078",
@@ -17917,6 +18013,38 @@
       "stage": "키즈"
     },
     {
+      "id": "adpickbiz_63e0a5c6",
+      "name": "퀵실버/퀵실버 키즈 TITANO 스노우 자켓 (KG51JS015KVJ)/아우터 패딩/점퍼",
+      "normalizedName": "퀵실버 퀵실버 키즈 titano 스노우 자켓 kg51js015kvj 아우터 패딩 점퍼",
+      "variant": "",
+      "modelCode": "TITANO",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761257686",
+      "imageUrls": [
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761257686"
+      ],
+      "category": "아우터",
+      "query": "키즈 자켓",
+      "offers": [
+        {
+          "merchant": "더블유컨셉코리아",
+          "merchantDomain": null,
+          "price": 154300,
+          "originalPrice": null,
+          "affiliateUrl": "https://biz.adpick.co.kr/r4755561?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_63e0a5c6"
+        }
+      ],
+      "offerCount": 1,
+      "minPrice": 154300,
+      "maxPrice": 154300,
+      "brand": null,
+      "fitStatus": "unverified",
+      "fitSource": null,
+      "sizeGuide": null,
+      "availableSizes": [],
+      "stage": "키즈"
+    },
+    {
       "id": "adpickbiz_cc85a001",
       "name": "[베네통키즈] [AK수원점] [베네통 키즈] 레더 자켓 QAJK03641(BK) [QAJK03641]",
       "normalizedName": "베네통키즈 ak수원점 베네통 키즈 레더 자켓 qajk03641 bk qajk03641",
@@ -17949,31 +18077,31 @@
       "stage": "키즈"
     },
     {
-      "id": "adpickbiz_63e0a5c6",
-      "name": "퀵실버/퀵실버 키즈 TITANO 스노우 자켓 (KG51JS015KVJ)/아우터 패딩/점퍼",
-      "normalizedName": "퀵실버 퀵실버 키즈 titano 스노우 자켓 kg51js015kvj 아우터 패딩 점퍼",
+      "id": "adpickbiz_e551c836",
+      "name": "[ AK백화점 ][베네통 키즈] 무스탕 라이더 자켓 QACT02661(BK)",
+      "normalizedName": "ak백화점 베네통 키즈 무스탕 라이더 자켓 qact02661 bk",
       "variant": "",
-      "modelCode": "TITANO",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761257686",
+      "modelCode": "QACT02661",
+      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761554803",
       "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761257686"
+        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761554803"
       ],
       "category": "아우터",
       "query": "키즈 자켓",
       "offers": [
         {
-          "merchant": "더블유컨셉코리아",
+          "merchant": "GS SHOP",
           "merchantDomain": null,
-          "price": 154300,
+          "price": 207200,
           "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r4755561?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_63e0a5c6"
+          "affiliateUrl": "https://biz.adpick.co.kr/r4869871?p_data=kkokkapick_catalog",
+          "externalProductId": "adpickbiz_e551c836"
         }
       ],
       "offerCount": 1,
-      "minPrice": 154300,
-      "maxPrice": 154300,
-      "brand": null,
+      "minPrice": 207200,
+      "maxPrice": 207200,
+      "brand": "베네통키즈",
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
@@ -18038,38 +18166,6 @@
       "minPrice": 50790,
       "maxPrice": 50790,
       "brand": "베네통키즈",
-      "fitStatus": "unverified",
-      "fitSource": null,
-      "sizeGuide": null,
-      "availableSizes": [],
-      "stage": "키즈"
-    },
-    {
-      "id": "adpickbiz_565f37ca",
-      "name": "[리바이스키즈][리바이스키즈] 소프트자켓 (주니어)",
-      "normalizedName": "리바이스키즈 리바이스키즈 소프트자켓 주니어",
-      "variant": "",
-      "modelCode": "",
-      "imageUrl": "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761257566",
-      "imageUrls": [
-        "https://d2iaagr1j041pi.cloudfront.net/apis/search_img.php?code=761257566"
-      ],
-      "category": "아우터",
-      "query": "키즈 자켓",
-      "offers": [
-        {
-          "merchant": "롯데홈쇼핑",
-          "merchantDomain": null,
-          "price": 39500,
-          "originalPrice": null,
-          "affiliateUrl": "https://biz.adpick.co.kr/r6234648?p_data=kkokkapick_catalog",
-          "externalProductId": "adpickbiz_565f37ca"
-        }
-      ],
-      "offerCount": 1,
-      "minPrice": 39500,
-      "maxPrice": 39500,
-      "brand": "리바이스키즈",
       "fitStatus": "unverified",
       "fitSource": null,
       "sizeGuide": null,
