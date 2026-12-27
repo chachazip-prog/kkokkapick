@@ -1,40 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:50:55.253Z",
+  "updatedAt": "2026-12-27T14:15:45.052Z",
   "retention": "bounded_demo_events",
   "events": [
-    {
-      "productId": "adpickbiz_471685cd",
-      "observedAt": "2026-12-06T18:33:01.063Z",
-      "previousPrice": 24360,
-      "price": 23150,
-      "direction": "down",
-      "changeAmount": -1210
-    },
-    {
-      "productId": "adpickbiz_1affc3fc",
-      "observedAt": "2026-12-06T18:33:01.063Z",
-      "previousPrice": 73850,
-      "price": 37620,
-      "direction": "down",
-      "changeAmount": -36230
-    },
-    {
-      "productId": "adpickbiz_c35b0b53",
-      "observedAt": "2026-12-06T18:33:01.063Z",
-      "previousPrice": 8550,
-      "price": 9500,
-      "direction": "up",
-      "changeAmount": 950
-    },
-    {
-      "productId": "adpickbiz_c0205443",
-      "observedAt": "2026-12-06T18:33:01.063Z",
-      "previousPrice": 44000,
-      "price": 41800,
-      "direction": "down",
-      "changeAmount": -2200
-    },
     {
       "productId": "adpickbiz_25238364",
       "observedAt": "2026-12-06T18:33:01.063Z",
@@ -8002,6 +7970,38 @@
       "price": 88350,
       "direction": "up",
       "changeAmount": 10600
+    },
+    {
+      "productId": "adpickbiz_60a19547",
+      "observedAt": "2026-12-27T14:15:45.052Z",
+      "previousPrice": 88350,
+      "price": 77750,
+      "direction": "down",
+      "changeAmount": -10600
+    },
+    {
+      "productId": "adpickbiz_7b51e7a0",
+      "observedAt": "2026-12-27T14:15:45.052Z",
+      "previousPrice": 13680,
+      "price": 15200,
+      "direction": "up",
+      "changeAmount": 1520
+    },
+    {
+      "productId": "adpickbiz_ff3a3cd",
+      "observedAt": "2026-12-27T14:15:45.052Z",
+      "previousPrice": 18000,
+      "price": 20900,
+      "direction": "up",
+      "changeAmount": 2900
+    },
+    {
+      "productId": "adpickbiz_25238364",
+      "observedAt": "2026-12-27T14:15:45.052Z",
+      "previousPrice": 27000,
+      "price": 30000,
+      "direction": "up",
+      "changeAmount": 3000
     }
   ]
 }
